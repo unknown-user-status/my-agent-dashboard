@@ -1,0 +1,8 @@
+﻿node.exe : Vercel CLI 52.0.0
+At C:\Users\USER\AppData\Roaming\npm\vercel.ps1:24 char:5
++     & "node$exe"  "$basedir/node_modules/vercel/dist/vc.js" $args
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Vercel CLI 52.0.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+52.0.0

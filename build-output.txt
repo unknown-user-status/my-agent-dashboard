@@ -1,0 +1,30 @@
+﻿
+> my-agent-dashboard@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.4 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 3.3s
+  Running TypeScript ...
+node.exe : Failed to type check.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Failed to type check.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./src/app/dashboard/providers/actions.ts:142:7
+Type error: Type 'string | null' is not assignable to type 'string'.
+  Type 'null' is not assignable to type 'string'.
+
+  [90m140 |[0m       name: data.name,
+  [90m141 |[0m       slug: data.slug,
+[31m[1m>[0m [90m142 |[0m       baseUrl: data.baseUrl || [36mnull[0m,
+  [90m    |[0m       [31m[1m^[0m
+  [90m143 |[0m       authType: data.authType,
+  [90m144 |[0m       userId,
+  [90m145 |[0m     },
+Next.js build worker exited with code: 1 and signal: null

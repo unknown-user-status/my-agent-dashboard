@@ -1,0 +1,7 @@
+﻿git : fatal: your current branch 'master' does not have any commits yet
+At line:1 char:1
++ git -C c:\Users\USER\CascadeProjects\my-agent-dashboard log --oneline ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: your cur...any commits yet:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
